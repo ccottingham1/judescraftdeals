@@ -4,7 +4,7 @@
 // Written by the refresh automation after every successful audit — the ONLY
 // place the displayed freshness date lives. Never a promise about the next run.
 export const meta = {
-  lastChecked: "December 16, 2026 at 1:46 PM Central",
+  lastChecked: "December 16, 2026 at 8:01 PM Central",
 };
 
 export type Craft = "Crochet" | "Beading";
