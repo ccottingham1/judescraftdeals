@@ -1,5 +1,11 @@
 # Refresh log
 
+## December 31, 2026 at 11:41 AM Central
+
+- **41** deals checked · 11 matched · 0 corrected · 0 removed · 0 flagged
+- Hobbii: reached, checked today · Hobby Lobby: reached, checked today · Walmart: not script-checkable · Michaels: not script-checkable
+- 20 new-deal candidate(s) surfaced (see refresh-candidates.md)
+
 ## December 30, 2026 at 8:08 PM Central
 
 - **41** deals checked · 11 matched · 0 corrected · 0 removed · 0 flagged
@@ -350,12 +356,6 @@
 - 20 new-deal candidate(s) surfaced (see refresh-candidates.md)
 
 ## November 25, 2026 at 1:45 PM Central
-
-- **42** deals checked · 12 matched · 0 corrected · 0 removed · 0 flagged
-- Hobbii: reached, checked today · Hobby Lobby: reached, checked today · Walmart: not script-checkable · Michaels: not script-checkable
-- 20 new-deal candidate(s) surfaced (see refresh-candidates.md)
-
-## November 24, 2026 at 10:46 PM Central
 
 - **42** deals checked · 12 matched · 0 corrected · 0 removed · 0 flagged
 - Hobbii: reached, checked today · Hobby Lobby: reached, checked today · Walmart: not script-checkable · Michaels: not script-checkable
